@@ -1,0 +1,6 @@
+{
+  "name": "Minimal Alarm",
+  "description": "A sleek, minimalist alarm app with custom system and uploaded sound support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
